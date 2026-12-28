@@ -121,7 +121,7 @@
             <ul class="tl reveal">
               <li>
                 <span class="yr">2024–2028</span>
-                <div><strong>Brainware University</strong><small>B.Tech in Computer Science and Engineering (AI &amp; ML)</small><small>CGPA: 8.30/10 · Barasat, West Bengal</small></div>
+                <div><strong>Brainware University</strong><small>B.Tech in Computer Science and Engineering (AI &amp; ML)</small><small>CGPA: 8.42/10 (up to 4th semester) · Barasat, West Bengal</small></div>
               </li>
               <li>
                 <span class="yr">2022</span>
@@ -164,13 +164,13 @@
           <div class="skills-panel">
             <h3 class="resume-subtitle reveal">Technical Skills</h3>
             <div class="skill-groups">
-              <section class="skill-group reveal"><h4>Programming Languages</h4><div class="skill-tags"><span>Python</span><span>Java</span><span>C</span></div></section>
-              <section class="skill-group reveal"><h4>Frontend Development</h4><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React.js</span><span>Bootstrap</span><span>Tailwind CSS</span></div></section>
-              <section class="skill-group reveal"><h4>Backend Development</h4><div class="skill-tags"><span>Node.js</span><span>Express.js</span><span>Flask</span><span>FastAPI</span></div></section>
-              <section class="skill-group reveal"><h4>Databases</h4><div class="skill-tags"><span>MySQL</span><span>SQLite</span><span>MongoDB</span><span>PostgreSQL</span><span>Supabase</span></div></section>
-              <section class="skill-group reveal"><h4>AI &amp; Machine Learning</h4><div class="skill-tags"><span>Machine Learning</span><span>Scikit-learn</span><span>Computer Vision</span><span>Generative AI</span><span>NumPy</span><span>Pandas</span></div></section>
-              <section class="skill-group reveal"><h4>Data Analytics</h4><div class="skill-tags"><span>Excel</span><span>Power BI</span><span>Tableau</span><span>SQL</span><span>Data Visualization</span><span>Exploratory Data Analysis</span></div></section>
-              <section class="skill-group reveal"><h4>Tools &amp; Technologies</h4><div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span></div></section>
+              <section class="skill-group reveal"><h4>Languages</h4><div class="skill-tags"><span>Python</span><span>Java</span><span>C</span><span>SQL</span></div></section>
+              <section class="skill-group reveal"><h4>Frontend Development</h4><div class="skill-tags"><span>React.js</span><span>TypeScript</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Tailwind CSS</span><span>Bootstrap</span></div></section>
+              <section class="skill-group reveal"><h4>Backend Development</h4><div class="skill-tags"><span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>JWT Authentication</span><span>GitHub OAuth</span></div></section>
+              <section class="skill-group reveal"><h4>Databases</h4><div class="skill-tags"><span>MongoDB</span><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>Supabase</span></div></section>
+              <section class="skill-group reveal"><h4>AI &amp; Data</h4><div class="skill-tags"><span>Gemini API</span><span>Multi-Agent Pipelines</span><span>Prompt Engineering</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span></div></section>
+              <section class="skill-group reveal"><h4>Core CS</h4><div class="skill-tags"><span>Data Structures &amp; Algorithms</span><span>OOP</span><span>Operating Systems</span><span>DBMS</span><span>Complexity Analysis</span></div></section>
+              <section class="skill-group reveal"><h4>Cloud &amp; Tools</h4><div class="skill-tags"><span>AWS</span><span>Docker</span><span>Render</span><span>Git</span><span>GitHub</span><span>Postman</span><span>Pytest</span></div></section>
             </div>
             <a class="resume-download" href="SHRABANTI_RESUME.pdf" download="SHRABANTI_RESUME.pdf" aria-label="Download Shrabanti Saha's resume PDF">
               <span aria-hidden="true">↓</span> Download Resume (PDF)
@@ -188,8 +188,28 @@
         <p class="section-intro reveal">A selection of projects across full-stack development, machine learning, and developer tools.</p>
         <div class="proj-grid">
           <article class="proj reveal">
-            <div class="project-topline"><span class="num">01</span><span class="project-label">Full-Stack AI · Computer Vision</span></div>
-            <div class="project-art project-art-lerni" aria-hidden="true"><span>LERNI</span><small>LEARN · EXPLORE · GROW</small></div>
+            <div class="project-topline"><span class="num">01</span><span class="project-label">Full-Stack AI · Quantitative Finance</span></div>
+            <div class="project-art project-art-image">
+              <img src="orvexa.jpg" alt="ORVEXA AI Stock Research and Practice Portfolio Platform interface" loading="lazy" />
+            </div>
+            <h3>ORVEXA</h3>
+            <p class="kind">AI Stock Research and Practice Portfolio Platform</p>
+            <p>Full-stack research tool for NSE stocks where Python calculates returns vs. Nifty 50, volatility, and position sizes, and a four-role LLM committee debates only source-cited news.</p>
+            <div class="chips light"><span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Docker</span></div>
+            <details class="project-details">
+              <summary>Architecture &amp; testing notes</summary>
+              <p>Designed prompt-injection and rumour defences (input sanitizer, source allow-lists, citation verifier) with point-in-time filtering to prevent look-ahead bias. Containerized with Docker, deployed on Render, and verified with 149 offline pytest tests and Ruff linting.</p>
+            </details>
+            <div class="links">
+              <a href="https://github.com/SHRABANTI044/ORVEXA.git" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://orvexa-a1ty.onrender.com/" target="_blank" rel="noopener noreferrer">Live project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="proj reveal">
+            <div class="project-topline"><span class="num">02</span><span class="project-label">Full-Stack AI · Computer Vision</span></div>
+            <div class="project-art project-art-image">
+              <img src="lerni.jpg" alt="Lerni Emotion-Aware Study Platform dashboard interface" loading="lazy" />
+            </div>
             <h3>Lerni — Emotion-Aware Study Platform</h3>
             <p class="kind">AI-Powered Learning Platform</p>
             <p>An interactive learning platform concept combining educational content, quizzes, emotion-aware assistance, and AI-powered tutoring.</p>
@@ -204,8 +224,10 @@
             </div>
           </article>
           <article class="proj reveal">
-            <div class="project-topline"><span class="num">02</span><span class="project-label">Full-Stack Machine Learning</span></div>
-            <div class="project-art project-art-cancer" aria-hidden="true"><span>ML</span><small>MODEL · PREDICTION</small></div>
+            <div class="project-topline"><span class="num">03</span><span class="project-label">Full-Stack Machine Learning</span></div>
+            <div class="project-art project-art-image">
+              <img src="breast-cancer.jpg" alt="Breast Cancer Prediction System interface" loading="lazy" />
+            </div>
             <h3>Breast Cancer Prediction System</h3>
             <p class="kind">Experimental Classification Application</p>
             <p>A machine-learning application that analyzes input features with a trained classification model and displays a prediction.</p>
@@ -222,8 +244,10 @@
             </div>
           </article>
           <article class="proj reveal">
-            <div class="project-topline"><span class="num">03</span><span class="project-label">Full-Stack · AI Integration</span></div>
-            <div class="project-art project-art-gitloop" aria-hidden="true"><span>GitLoop</span><small>REPOSITORY INTELLIGENCE</small></div>
+            <div class="project-topline"><span class="num">04</span><span class="project-label">Full-Stack · AI Integration</span></div>
+            <div class="project-art project-art-image">
+              <img src="gitloop.jpg" alt="GitLoop GitHub Repository Intelligence Platform interface" loading="lazy" />
+            </div>
             <p class="status-badge">Currently in Development</p>
             <h3>GitLoop</h3>
             <p class="kind">GitHub Repository Intelligence Platform</p>
@@ -238,7 +262,6 @@
             </div>
           </article>
         </div>
-        <p class="asset-note">Project screenshots and detailed case-study materials were not included in the available project files.</p>
       </div>
     </section>
 
